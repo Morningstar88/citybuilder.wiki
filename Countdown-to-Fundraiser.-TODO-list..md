@@ -6,6 +6,12 @@
 - Add Edit/Delete Button for User. - Frontend/Jake
 - Improve Upload Form. - Frontend/Jake
 
+# Mid-Priority Tasks
+
+- Citybuilder and other navbar links must connect to homepage, and articles.
+
+
+
 
 
 
