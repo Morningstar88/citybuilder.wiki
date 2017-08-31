@@ -3,9 +3,9 @@
 - Projects on front page need to display side-by-side on desktop view. - Backend/Denis
 - Fix comment Captcha. - Backend/Denis
 - Add News Feed App to Front Page. - Frontend/Jake
-- Add Edit/Delete Button for User. - Frontend/Jake
 - Improve Upload Form. - Frontend/Jake
 - Make A-Record for Citybuilder.microflow.io - Frontend/Jake
+- Add Edit/Delete Button for User. - Frontend/Jake DONE!
 
 # Mid-Priority Tasks
 
