@@ -1,9 +1,13 @@
 # Essential Tasks Before The Fundraiser 
 
-- Projects on front page need to display side-by-side on desktop view.
-- Add News Feed App to Front Page.
-- Add Edit/Delete Button for User.
-- Improve Upload Form.
-- Fix comment Captcha.
+- Projects on front page need to display side-by-side on desktop view. - Backend/Denis
+- Fix comment Captcha. - Backend/Denis
+- Add News Feed App to Front Page. - Frontend/Jake
+- Add Edit/Delete Button for User. - Frontend/Jake
+- Improve Upload Form. - Frontend/Jake
 
-# Non-Essential Tasks
+
+
+
+
+
