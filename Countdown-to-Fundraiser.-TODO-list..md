@@ -5,6 +5,7 @@
 - Add News Feed App to Front Page. - Frontend/Jake
 - Add Edit/Delete Button for User. - Frontend/Jake
 - Improve Upload Form. - Frontend/Jake
+- Make A-Record for Citybuilder.microflow.io - Frontend/Jake
 
 # Mid-Priority Tasks
 
